@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local runtime state & logs
+logs/
+.osmo_device_id
+*.part
+
+# macOS metadata
+.DS_Store
